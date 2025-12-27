@@ -1,0 +1,10 @@
+# Ignore large or derived data artifacts
+data/contours.json
+data/segments.csv
+data/processed/
+data/interim/
+
+# Local environments / caches
+.venv/
+__pycache__/
+.DS_Store
